@@ -1,0 +1,39 @@
+{
+  "job_title": "Machine Learning Engineer",
+
+  "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch",
+    "Computer Vision",
+    "NLP"
+  ],
+
+  "preferred_skills": [
+    "Docker",
+    "AWS",
+    "MLOps",
+    "FastAPI",
+    "HuggingFace"
+  ],
+
+  "education_required": [
+    "BS Computer Science",
+    "MS Computer Science",
+    "B.Tech",
+    "Bachelor",
+    "Master"
+  ],
+
+  "min_experience_years": 0,
+
+  "extra_requirements": {
+    "certifications": [
+      "AWS",
+      "Microsoft AI"
+    ]
+  }
+
+}
